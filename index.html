@@ -78,30 +78,7 @@ button:hover{
     <img src="https://i.ibb.co/7dGjZb80/6.jpg" alt="Logo" style="height:40px;">
     SUPERVECTAR LISTAS IPTV EXTERNAS M3U
 </h1>
-<div id="notice">
-  ⚠️ PARA ACCEDER A ALGUNAS LISTAS NECESITAS ESTAR CONECTADO A UN SERVIDOR VPN:
-  <a href="https://one.one.one.one/es-ES/" target="_blank">Descargar aqui VPN WARP 1.1.1.1</a> 
 
-</div>
-
-<div id="notice">
-  ⚠️ Para reproducir las listas en ANDROID es necesario abrirlas en el reproductor externo WISEPLAY:
-  <a href="https://play.google.com/store/apps/details?id=com.wiseplay&hl=es" target="_blank">Descargar WISEPLAY Android</a> |
-  <a href="https://drive.google.com/file/d/1B-xTvZSLkSu6VlFn2dfFj2zJtIkPTy6S/view" target="_blank">Descargar WISEPLAY Android TV</a> 
-  
-</div>
-
-<div id="notice">
-  ⚠️ Para reproducir las listas en IPHONE/IPAD es necesario abrirlas en el reproductor externo WHATPLAY:
-  <a href="https://apps.apple.com/us/app/whatplay-reproductor-iptv/id6443530611" target="_blank">Descargar WHATPLAY Iphone/Ipad</a> 
-
-</div>
-
-<div id="notice">
-  ⚠️ Para reproducir las listas en WINDOWS es necesario abrirlas en el reproductor externo IP-TV PLAYER:
-  <a href="http://e.informer.com/borpas.info/iptvplayer" target="_blank">Descargar IP-TV PLAYER Windows</a> 
-
-</div>
 
 <div id="listas"></div>
 
@@ -114,16 +91,6 @@ Cargando listas IPTV...
 const listas = [
 
     {
-        nombre: "📺 TDT ESPAÑA",
-        url: "https://www.tdtchannels.com/lists/tvradio.m3u8"
-    },
-
-    {
-        nombre: "📺 TV GLOBAL",
-        url: "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
-    },
-
-    {
         nombre: "🌍 LISTAS IPTV SUPERVECTAR. ESPAÑA Y INTERNACIONAL (VPN)",
         url: "https://supervectar-coder.github.io/SVIPTVLISTASM3U/"
     },
@@ -131,13 +98,9 @@ const listas = [
     {
         nombre: "🌍 OTRAS LISTAS IPTV. ESPAÑA Y INTERNACIONAL (VPN)",
         url: "https://supervectar-coder.github.io/IPTVLISTASM3U/"
-    },
-		
-    {
-        nombre: "🌍 VAVOO IPTV INTERNACIONAL (VPN)",
-        url: "https://raw.githubusercontent.com/SuperNova-Repo/Vavuu-IPTV/main/Vavoo-IPTV-All_Countries.m3u8"
-
     }
+		
+
 ];
 
 function cargarListas(){
@@ -169,12 +132,10 @@ function cargarListas(){
             <div class="botones">
 
                 <button onclick="abrir('${lista.url}')">
-                    ⬇ DESCARGAR
+                    MOSTRAR LISTAS
                 </button>
 
-                <button onclick="copiar('${lista.url}')">
-                    📋 COPIAR URL
-                </button>
+
 
             </div>
         `;
